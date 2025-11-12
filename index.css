@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #ff2fce, #0fe3ff);
+  min-height: 100vh;
+}
+.menu {
+  background-color: #3b9dff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  position: sticky;
+  top: 0;
+  border: 2px solid white;
+  z-index: 100;
+  padding: 10px 20px;
+}
+/* more icon ke last e nite */
+.menu ul .more {
+  margin-left: auto;
+}
+.menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: left;
+  gap: 30px;
+}
+.menu ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 15px 12px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+.menu ul li a:hover {
+  background-color: yellow;
+  color: black;
+  position: static;
+  padding: 15px 12px;
+  border-radius: 15px;
+}
+.Name {
+  color: white;
+  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: large;
+  text-transform: uppercase;
+}
+.NB {
+  width: 80%;
+  max-width: 600px;
+  margin: 100px auto;
+  background: linear-gradient(to right, #ffffff, #e6f0ff);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  padding: 20px 25px;
+  font-family: "Segoe UI", sans-serif;
+}
+.NB h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 24px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.Notice {
+  margin-bottom: 10px;
+}
+.Notice .Ti {
+  background: #9501ff;
+  color: white;
+  padding: 12px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: "SolaimanLipi", sans-serif;
+}
+.Notice .Ti:hover {
+  background: #ff39db;
+}
+.Notice .detail {
+  display: none;
+  background: #ccddff;
+  padding: 12px 15px;
+  border-radius: 6px;
+  border-left: 4px solid #007bff;
+  margin-top: 5px;
+  animation: fadeIn 0.4s ease;
+  font-family: "Siyam Rupali", sans-serif;
+}
+.hed {
+  text-align: center;
+  margin: 30px 0;
+  padding: 10px 20px;
+  background-color: #f0f8ff;
+  border-radius: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.hed h2 {
+  font-size: 24px;
+  color: #333;
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}

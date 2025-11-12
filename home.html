@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link href="https://fonts.maateen.me/siyam-rupali/font.css" rel="stylesheet">
+    <link href="https://fonts.maateen.me/nikosh/font.css" rel="stylesheet">
+    <link href="https://fonts.maateen.me/solaiman-lipi/font.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <nav class="menu">
+        <ul>
+            <li><a href="home.html"><i class="fa-solid fa-house-user"></i></a></li>
+            <li><a href="routine.html"><i class="fas fa-calendar-alt"></i></a></li>
+            <li><a href="student.html"><i class="fa-solid fa-user-graduate"></i></a></li>
+            <li><a href="notice.html"><i class="fa-solid fa-bullhorn"></i></a></li>
+            <li class="more"><a href="others.html"><i class="fa-solid fa-bars"></i></a></li>
+        </ul>
+    </nav>
+        <div class="hed">
+            <h1>Welcome to 4CSTB1</h1>
+        </div>
+        <div class="container">
+            <div class="headR">
+                <h1>Today's Routine</h1>
+                <p>Showing Only Today's Classes</p>
+                <div class="today-info">
+                    <div class="today-date" id="todayDate"></div>
+                    <div class="today-day" id="today-day"></div>
+                </div>
+            </div>
+            <div class="routine-table-container">
+                <table class="routine-table">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th><span class="period-time">8:00 - 8:45 AM</span></th>
+                            <th><span class="period-time">8:45 - 9:30 AM</span></th>
+                            <th><span class="period-time">9:30 - 10:15 AM</span></th>
+                            <th><span class="period-time">10:15 - 11:00 AM</span></th>
+                            <th><span class="period-time">11:00 - 11:45 AM</span></th>
+                            <th><span class="period-time">11:45 - 12:30 PM</span></th>
+                            <th><span class="period-time">12:30 - 1:15 PM</span></th>
+                            <th><span class="period-time">1:15 - 2:00 PM</span></th>
+                        </tr>
+                    </thead>
+                    <tbody id="todayRoutine">
+                        <!--Javascript-->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="NB">
+            <h2>Important Notice</h2>
+            <div id="homepageNotices">
+            <!-- Notices will be loaded here by JavaScript -->
+            </div>
+            <div id="defaultNotice" class="Notice">
+                <div class="Ti" onclick="toggleNotice(this)">
+                    ভর্তি নোটিশ
+                </div>
+                <div class="detail">
+                    Demo!!
+                </div>
+            </div>
+        </div>
+    </header>
+    <footer>
+        <div class="down">
+            <h3>4CSTB1 Official group</h3>
+            <a href="https://m.me/j/AbZjmQXnGCXef1dx/" target="_blank" class="social-link messenger"><i class="fa-solid fa-comments"></i> 4CSTB1 (Notice)</a>
+            <a href="https://chat.whatsapp.com/IVepJktRMpeBQnDRXIEgno" target="_blank" class="social-link whatsapp"><i class="fa-brands fa-whatsapp"></i> 4CSTB1 (Notice)</a>
+            <a href="https://m.me/j/AbYHl9eJ6LJeErfx/" target="_blank" class="social-link messenger"><i class="fa-solid fa-comment-dots"></i> 4CSTB1 (Adda)</a>
+            <a href="https://ig.me/j/AbaS3N6pOawQkxS-/" target="_blank" class="social-link instagram"><i class="fa-brands fa-instagram"></i> 4CSTB1 (Reels Adda)</a>
+            <p>&copy; 2025 4-CST-B1 </p>
+        </div>
+    </footer>
+    <script src="home.js"></script>
+</body>
+</html>
